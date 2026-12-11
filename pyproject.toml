@@ -4,7 +4,7 @@ version = "0.1.0"
 description = "Insurance Corporation of British Columbia's Reported Crashes Dataset."
 readme = "README.md"
 authors = [
-    { name = "galenseilis", email = "galen.seilis@seilis.ca" }
+    { name = "galenseilis" }
 ]
 license = "Apache-2.0"
 license-files = ["LICENSE"]
